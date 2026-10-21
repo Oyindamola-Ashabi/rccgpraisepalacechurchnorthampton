@@ -38,7 +38,7 @@ function originFromRequest() {
  * Never returns the pastor's email to the browser.
  */
 export const notifyPastorOfAppointment = createServerFn({ method: "POST" })
-  .inputValidator((data: { appointmentId: string }) => {
+  .validator((data: { appointmentId: string }) => {
     const id = String(data?.appointmentId ?? "").trim();
     if (!/^[0-9a-fA-F-]{36}$/.test(id)) throw new Error("Invalid appointment id");
     return { appointmentId: id };
@@ -113,7 +113,7 @@ export const notifyPastorOfAppointment = createServerFn({ method: "POST" })
  */
 export const updateAppointmentStatus = createServerFn({ method: "POST" })
   .middleware([requireSupabaseAuth])
-  .inputValidator(
+  .validator(
     (data: {
       appointmentId: string;
       status: string;
