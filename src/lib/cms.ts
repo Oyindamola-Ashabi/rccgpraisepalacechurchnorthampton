@@ -26,7 +26,7 @@ export const SETTINGS_FALLBACK: SiteSettings = {
   short_description:
     "A vibrant Redeemed Christian Church of God parish in Northampton, UK. Come as you are — it shall end in praise.",
   phone: null,
-  email: "rccgpraisepalace01@gmail.com",
+  email: "pastorabamgbala@praisepalace.org.uk",
   address: "Briar Hill Community Centre NN4 8SX",
   service_times: "Sunday Worship 10:00 AM · Wednesday Bible Study 7:00 PM",
   map_url: "https://www.google.com/maps/search/?api=1&query=Briar+Hill+Community+Centre+NN4+8SX",

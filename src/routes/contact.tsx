@@ -56,7 +56,7 @@ function ContactPage() {
             <div className="space-y-5">
               {([
                 { icon: MapPin, label: "Address", value: "Briar Hill Community Centre NN4 8SX" },
-                { icon: Mail, label: "Email", value: "rccgpraisepalace01@gmail.com", href: "mailto:rccgpraisepalace01@gmail.com" },
+                { icon: Mail, label: "Email", value: "pastorabamgbala@praisepalace.org.uk", href: "mailto:pastorabamgbala@praisepalace.org.uk" },
                 ...(settings.phone
                   ? [{ icon: Phone, label: "Phone", value: settings.phone, href: `tel:${settings.phone.replace(/\s+/g, "")}` }]
                   : []),

@@ -97,8 +97,8 @@ function MensFellowshipPage() {
         <Section>
           <SectionHeader eyebrow="Get in Touch" title="Reach the Men's Team" />
           <div className="mx-auto max-w-2xl rounded-2xl bg-card p-8 shadow-card ring-1 ring-black/5 grid gap-4 sm:grid-cols-2">
-            <a href="mailto:rccgpraisepalace01@gmail.com" className="flex items-center gap-3 hover:text-[#E13495]">
-              <Mail className="h-5 w-5 text-[#E13495]" /> rccgpraisepalace01@gmail.com
+            <a href="mailto:pastorabamgbala@praisepalace.org.uk" className="flex items-center gap-3 hover:text-[#E13495]">
+              <Mail className="h-5 w-5 text-[#E13495]" /> pastorabamgbala@praisepalace.org.uk
             </a>
             {settings.phone && (
               <a href={`tel:${settings.phone.replace(/\s+/g, "")}`} className="flex items-center gap-3 hover:text-[#E13495]">

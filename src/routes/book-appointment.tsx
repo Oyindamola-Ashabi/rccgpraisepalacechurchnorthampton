@@ -294,7 +294,7 @@ function BookAppointmentPage() {
                 {settings.phone && (
                   <a href={`tel:${settings.phone.replace(/\s+/g, "")}`} className="flex items-center gap-2 hover:text-[#E13495]"><Phone className="h-4 w-4 text-[#E13495]" /> {settings.phone}</a>
                 )}
-                <a href="mailto:rccgpraisepalace01@gmail.com" className="flex items-center gap-2 hover:text-[#E13495] break-all"><Mail className="h-4 w-4 text-[#E13495]" /> rccgpraisepalace01@gmail.com</a>
+                <a href="mailto:pastorabamgbala@praisepalace.org.uk" className="flex items-center gap-2 hover:text-[#E13495] break-all"><Mail className="h-4 w-4 text-[#E13495]" /> pastorabamgbala@praisepalace.org.uk</a>
               </div>
             </div>
           </aside>
