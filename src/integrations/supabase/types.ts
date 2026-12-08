@@ -189,6 +189,72 @@ export type Database = {
           },
         ]
       }
+      member_businesses: {
+        Row: {
+          id: string
+          business_name: string
+          slug: string
+          category: string
+          short_description: string | null
+          full_description: string | null
+          website_url: string
+          linkedin_url: string | null
+          image_url: string | null
+          location: string | null
+          service_area: string | null
+          member_name: string | null
+          member_role: string | null
+          email: string | null
+          phone: string | null
+          is_published: boolean
+          display_order: number
+          created_at: string
+          updated_at: string
+        }
+        Insert: {
+          id?: string
+          business_name: string
+          slug: string
+          category?: string
+          short_description?: string | null
+          full_description?: string | null
+          website_url: string
+          linkedin_url?: string | null
+          image_url?: string | null
+          location?: string | null
+          service_area?: string | null
+          member_name?: string | null
+          member_role?: string | null
+          email?: string | null
+          phone?: string | null
+          is_published?: boolean
+          display_order?: number
+          created_at?: string
+          updated_at?: string
+        }
+        Update: {
+          id?: string
+          business_name?: string
+          slug?: string
+          category?: string
+          short_description?: string | null
+          full_description?: string | null
+          website_url?: string
+          linkedin_url?: string | null
+          image_url?: string | null
+          location?: string | null
+          service_area?: string | null
+          member_name?: string | null
+          member_role?: string | null
+          email?: string | null
+          phone?: string | null
+          is_published?: boolean
+          display_order?: number
+          created_at?: string
+          updated_at?: string
+        }
+        Relationships: []
+      }
       contact_messages: {
         Row: {
           admin_notes: string | null

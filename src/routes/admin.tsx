@@ -1,6 +1,6 @@
 import { createFileRoute, Outlet, Link, useRouterState, useNavigate } from "@tanstack/react-router";
 import { useEffect } from "react";
-import { Loader2, LayoutDashboard, Mail, CalendarCheck, HeartHandshake, Quote, Users, LogOut, UserCog, Settings, FileText, Image as ImageIcon, Images, Church, CalendarDays, HandCoins, Mic, Headphones, Menu as MenuIcon, ClipboardList } from "lucide-react";
+import { Loader2, LayoutDashboard, Mail, CalendarCheck, HeartHandshake, Quote, Users, LogOut, UserCog, Settings, FileText, Image as ImageIcon, Images, Church, CalendarDays, HandCoins, Mic, Headphones, Menu as MenuIcon, ClipboardList, Briefcase } from "lucide-react";
 import { adminSignOut, isStaff, roleLabel, useAdminSession } from "@/lib/admin-auth";
 import { cn } from "@/lib/utils";
 
@@ -24,6 +24,7 @@ const NAV = [
   { to: "/admin/pastors", label: "Pastors", icon: UserCog },
   { to: "/admin/giving", label: "Giving Page", icon: HandCoins },
   { to: "/admin/registrations", label: "Event Registrations", icon: ClipboardList },
+  { to: "/admin/member-businesses", label: "Member Businesses", icon: Briefcase },
   { to: "/admin/appointments", label: "Appointments", icon: CalendarCheck },
   { to: "/admin/contact", label: "Contact Messages", icon: Mail },
   { to: "/admin/prayer", label: "Prayer Requests", icon: HeartHandshake },
