@@ -1179,3 +1179,67 @@ export function albumItemPoster(item: GalleryImage): string | null {
 }
 
 
+/* =====================================================================
+ * Member Business Directory
+ * ===================================================================== */
+
+export type MemberBusiness = {
+  id: string;
+  business_name: string;
+  slug: string;
+  category: string;
+  short_description: string | null;
+  full_description: string | null;
+  website_url: string;
+  linkedin_url: string | null;
+  image_url: string | null;
+  location: string | null;
+  service_area: string | null;
+  member_name: string | null;
+  member_role: string | null;
+  email: string | null;
+  phone: string | null;
+  is_published: boolean;
+  display_order: number;
+  created_at: string;
+  updated_at: string;
+};
+
+export const BUSINESS_CATEGORIES = [
+  "Accounting & Finance",
+  "Beauty & Personal Care",
+  "Construction & Property",
+  "Creative & Media",
+  "Education & Training",
+  "Food & Hospitality",
+  "Health & Wellness",
+  "Professional Services",
+  "Retail",
+  "Technology",
+  "Transport",
+  "Other",
+] as const;
+
+/** Published businesses, ordered by display_order then alphabetically. */
+export function usePublishedMemberBusinesses() {
+  return useCmsList<MemberBusiness>(() =>
+    supabase
+      .from("member_businesses" as any)
+      .select("*")
+      .eq("is_published", true)
+      .order("display_order")
+      .order("business_name"),
+  );
+}
+
+/** All businesses (published + unpublished) — for the admin area. */
+export function useAllMemberBusinesses() {
+  return useCmsList<MemberBusiness>(() =>
+    supabase
+      .from("member_businesses" as any)
+      .select("*")
+      .order("display_order")
+      .order("business_name"),
+  );
+}
+

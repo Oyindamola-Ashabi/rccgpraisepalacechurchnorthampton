@@ -9,129 +9,66 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as TestimoniesRouteImport } from './routes/testimonies'
-import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
-import { Route as ShareTestimonyRouteImport } from './routes/share-testimony'
-import { Route as SermonsRouteImport } from './routes/sermons'
-import { Route as PrayerRequestRouteImport } from './routes/prayer-request'
-import { Route as PodcastsRouteImport } from './routes/podcasts'
-import { Route as PlanAVisitRouteImport } from './routes/plan-a-visit'
-import { Route as MediaRouteImport } from './routes/media'
-import { Route as HomeRouteImport } from './routes/home'
-import { Route as GiveRouteImport } from './routes/give'
-import { Route as EventsRouteImport } from './routes/events'
-import { Route as ContactRouteImport } from './routes/contact'
-import { Route as BookAppointmentRouteImport } from './routes/book-appointment'
-import { Route as AdminRouteImport } from './routes/admin'
-import { Route as AboutRouteImport } from './routes/about'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as SermonsIndexRouteImport } from './routes/sermons.index'
-import { Route as PodcastsIndexRouteImport } from './routes/podcasts.index'
-import { Route as MinistriesIndexRouteImport } from './routes/ministries.index'
-import { Route as MediaIndexRouteImport } from './routes/media.index'
-import { Route as EventsIndexRouteImport } from './routes/events.index'
+import { Route as AboutRouteImport } from './routes/about'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as BookAppointmentRouteImport } from './routes/book-appointment'
+import { Route as ContactRouteImport } from './routes/contact'
+import { Route as EventsRouteImport } from './routes/events'
+import { Route as GiveRouteImport } from './routes/give'
+import { Route as HomeRouteImport } from './routes/home'
+import { Route as MediaRouteImport } from './routes/media'
+import { Route as MemberBusinessesRouteImport } from './routes/member-businesses'
+import { Route as PlanAVisitRouteImport } from './routes/plan-a-visit'
+import { Route as PodcastsRouteImport } from './routes/podcasts'
+import { Route as PrayerRequestRouteImport } from './routes/prayer-request'
+import { Route as SermonsRouteImport } from './routes/sermons'
+import { Route as ShareTestimonyRouteImport } from './routes/share-testimony'
+import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as TestimoniesRouteImport } from './routes/testimonies'
 import { Route as AdminIndexRouteImport } from './routes/admin.index'
-import { Route as SermonsSlugRouteImport } from './routes/sermons.$slug'
-import { Route as PodcastsSlugRouteImport } from './routes/podcasts.$slug'
-import { Route as PagesGivingRouteImport } from './routes/pages.giving'
-import { Route as MinistriesWomensFellowshipRouteImport } from './routes/ministries.womens-fellowship'
-import { Route as MinistriesOutreachRouteImport } from './routes/ministries.outreach'
-import { Route as MinistriesMensFellowshipRouteImport } from './routes/ministries.mens-fellowship'
-import { Route as MinistriesCommunityOutreachRouteImport } from './routes/ministries.community-outreach'
-import { Route as MinistriesSlugRouteImport } from './routes/ministries.$slug'
-import { Route as MediaPodcastRouteImport } from './routes/media.podcast'
-import { Route as MediaGalleryRouteImport } from './routes/media.gallery'
-import { Route as EventsCouplesRetreatRouteImport } from './routes/events.couples-retreat'
-import { Route as EventsCouplesRouteImport } from './routes/events.couples'
-import { Route as EventsAlbumsRouteImport } from './routes/events.albums'
-import { Route as AdminVisitsRouteImport } from './routes/admin.visits'
-import { Route as AdminTestimoniesRouteImport } from './routes/admin.testimonies'
-import { Route as AdminSettingsRouteImport } from './routes/admin.settings'
-import { Route as AdminSermonsRouteImport } from './routes/admin.sermons'
-import { Route as AdminRegistrationsRouteImport } from './routes/admin.registrations'
-import { Route as AdminPrayerRouteImport } from './routes/admin.prayer'
-import { Route as AdminPodcastsRouteImport } from './routes/admin.podcasts'
-import { Route as AdminPastorsRouteImport } from './routes/admin.pastors'
-import { Route as AdminPagesRouteImport } from './routes/admin.pages'
-import { Route as AdminNavigationRouteImport } from './routes/admin.navigation'
-import { Route as AdminMinistriesRouteImport } from './routes/admin.ministries'
-import { Route as AdminMediaRouteImport } from './routes/admin.media'
-import { Route as AdminLoginRouteImport } from './routes/admin.login'
-import { Route as AdminGivingRouteImport } from './routes/admin.giving'
-import { Route as AdminGalleryRouteImport } from './routes/admin.gallery'
-import { Route as AdminEventsRouteImport } from './routes/admin.events'
-import { Route as AdminContactRouteImport } from './routes/admin.contact'
 import { Route as AdminAppointmentsRouteImport } from './routes/admin.appointments'
+import { Route as AdminContactRouteImport } from './routes/admin.contact'
+import { Route as AdminEventsRouteImport } from './routes/admin.events'
+import { Route as AdminGalleryRouteImport } from './routes/admin.gallery'
+import { Route as AdminGivingRouteImport } from './routes/admin.giving'
+import { Route as AdminLoginRouteImport } from './routes/admin.login'
+import { Route as AdminMediaRouteImport } from './routes/admin.media'
+import { Route as AdminMemberBusinessesRouteImport } from './routes/admin.member-businesses'
+import { Route as AdminMinistriesRouteImport } from './routes/admin.ministries'
+import { Route as AdminNavigationRouteImport } from './routes/admin.navigation'
+import { Route as AdminPagesRouteImport } from './routes/admin.pages'
+import { Route as AdminPastorsRouteImport } from './routes/admin.pastors'
+import { Route as AdminPodcastsRouteImport } from './routes/admin.podcasts'
+import { Route as AdminPrayerRouteImport } from './routes/admin.prayer'
+import { Route as AdminRegistrationsRouteImport } from './routes/admin.registrations'
+import { Route as AdminSermonsRouteImport } from './routes/admin.sermons'
+import { Route as AdminSettingsRouteImport } from './routes/admin.settings'
+import { Route as AdminTestimoniesRouteImport } from './routes/admin.testimonies'
+import { Route as AdminVisitsRouteImport } from './routes/admin.visits'
+import { Route as EventsIndexRouteImport } from './routes/events.index'
+import { Route as EventsAlbumsRouteImport } from './routes/events.albums'
+import { Route as EventsCouplesRouteImport } from './routes/events.couples'
+import { Route as EventsCouplesRetreatRouteImport } from './routes/events.couples-retreat'
+import { Route as MediaIndexRouteImport } from './routes/media.index'
+import { Route as MediaGalleryRouteImport } from './routes/media.gallery'
+import { Route as MediaPodcastRouteImport } from './routes/media.podcast'
+import { Route as MinistriesIndexRouteImport } from './routes/ministries.index'
+import { Route as MinistriesSlugRouteImport } from './routes/ministries.$slug'
+import { Route as MinistriesCommunityOutreachRouteImport } from './routes/ministries.community-outreach'
+import { Route as MinistriesMensFellowshipRouteImport } from './routes/ministries.mens-fellowship'
+import { Route as MinistriesOutreachRouteImport } from './routes/ministries.outreach'
+import { Route as MinistriesWomensFellowshipRouteImport } from './routes/ministries.womens-fellowship'
+import { Route as PagesGivingRouteImport } from './routes/pages.giving'
+import { Route as PodcastsIndexRouteImport } from './routes/podcasts.index'
+import { Route as PodcastsSlugRouteImport } from './routes/podcasts.$slug'
+import { Route as SermonsIndexRouteImport } from './routes/sermons.index'
+import { Route as SermonsSlugRouteImport } from './routes/sermons.$slug'
 import { Route as GalleryNggallerySundayServicesRouteImport } from './routes/gallery.nggallery.sunday-services'
 
-const TestimoniesRoute = TestimoniesRouteImport.update({
-  id: '/testimonies',
-  path: '/testimonies',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
-  id: '/sitemap.xml',
-  path: '/sitemap.xml',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ShareTestimonyRoute = ShareTestimonyRouteImport.update({
-  id: '/share-testimony',
-  path: '/share-testimony',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const SermonsRoute = SermonsRouteImport.update({
-  id: '/sermons',
-  path: '/sermons',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PrayerRequestRoute = PrayerRequestRouteImport.update({
-  id: '/prayer-request',
-  path: '/prayer-request',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PodcastsRoute = PodcastsRouteImport.update({
-  id: '/podcasts',
-  path: '/podcasts',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PlanAVisitRoute = PlanAVisitRouteImport.update({
-  id: '/plan-a-visit',
-  path: '/plan-a-visit',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const MediaRoute = MediaRouteImport.update({
-  id: '/media',
-  path: '/media',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HomeRoute = HomeRouteImport.update({
-  id: '/home',
-  path: '/home',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const GiveRoute = GiveRouteImport.update({
-  id: '/give',
-  path: '/give',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const EventsRoute = EventsRouteImport.update({
-  id: '/events',
-  path: '/events',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const ContactRoute = ContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const BookAppointmentRoute = BookAppointmentRouteImport.update({
-  id: '/book-appointment',
-  path: '/book-appointment',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdminRoute = AdminRouteImport.update({
-  id: '/admin',
-  path: '/admin',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AboutRoute = AboutRouteImport.update({
@@ -139,54 +76,241 @@ const AboutRoute = AboutRouteImport.update({
   path: '/about',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
   getParentRoute: () => rootRouteImport,
 } as any)
-const SermonsIndexRoute = SermonsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => SermonsRoute,
-} as any)
-const PodcastsIndexRoute = PodcastsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => PodcastsRoute,
-} as any)
-const MinistriesIndexRoute = MinistriesIndexRouteImport.update({
-  id: '/ministries/',
-  path: '/ministries/',
+const BookAppointmentRoute = BookAppointmentRouteImport.update({
+  id: '/book-appointment',
+  path: '/book-appointment',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MediaIndexRoute = MediaIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => MediaRoute,
+const ContactRoute = ContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const EventsIndexRoute = EventsIndexRouteImport.update({
-  id: '/',
-  path: '/',
-  getParentRoute: () => EventsRoute,
+const EventsRoute = EventsRouteImport.update({
+  id: '/events',
+  path: '/events',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GiveRoute = GiveRouteImport.update({
+  id: '/give',
+  path: '/give',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const HomeRoute = HomeRouteImport.update({
+  id: '/home',
+  path: '/home',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MediaRoute = MediaRouteImport.update({
+  id: '/media',
+  path: '/media',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MemberBusinessesRoute = MemberBusinessesRouteImport.update({
+  id: '/member-businesses',
+  path: '/member-businesses',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PlanAVisitRoute = PlanAVisitRouteImport.update({
+  id: '/plan-a-visit',
+  path: '/plan-a-visit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PodcastsRoute = PodcastsRouteImport.update({
+  id: '/podcasts',
+  path: '/podcasts',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PrayerRequestRoute = PrayerRequestRouteImport.update({
+  id: '/prayer-request',
+  path: '/prayer-request',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SermonsRoute = SermonsRouteImport.update({
+  id: '/sermons',
+  path: '/sermons',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ShareTestimonyRoute = ShareTestimonyRouteImport.update({
+  id: '/share-testimony',
+  path: '/share-testimony',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
+  id: '/sitemap.xml',
+  path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TestimoniesRoute = TestimoniesRouteImport.update({
+  id: '/testimonies',
+  path: '/testimonies',
+  getParentRoute: () => rootRouteImport,
 } as any)
 const AdminIndexRoute = AdminIndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => AdminRoute,
 } as any)
-const SermonsSlugRoute = SermonsSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => SermonsRoute,
+const AdminAppointmentsRoute = AdminAppointmentsRouteImport.update({
+  id: '/appointments',
+  path: '/appointments',
+  getParentRoute: () => AdminRoute,
 } as any)
-const PodcastsSlugRoute = PodcastsSlugRouteImport.update({
-  id: '/$slug',
-  path: '/$slug',
-  getParentRoute: () => PodcastsRoute,
+const AdminContactRoute = AdminContactRouteImport.update({
+  id: '/contact',
+  path: '/contact',
+  getParentRoute: () => AdminRoute,
 } as any)
-const PagesGivingRoute = PagesGivingRouteImport.update({
-  id: '/pages/giving',
-  path: '/pages/giving',
+const AdminEventsRoute = AdminEventsRouteImport.update({
+  id: '/events',
+  path: '/events',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminGalleryRoute = AdminGalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminGivingRoute = AdminGivingRouteImport.update({
+  id: '/giving',
+  path: '/giving',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminLoginRoute = AdminLoginRouteImport.update({
+  id: '/login',
+  path: '/login',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminMediaRoute = AdminMediaRouteImport.update({
+  id: '/media',
+  path: '/media',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminMemberBusinessesRoute = AdminMemberBusinessesRouteImport.update({
+  id: '/member-businesses',
+  path: '/member-businesses',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminMinistriesRoute = AdminMinistriesRouteImport.update({
+  id: '/ministries',
+  path: '/ministries',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminNavigationRoute = AdminNavigationRouteImport.update({
+  id: '/navigation',
+  path: '/navigation',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminPagesRoute = AdminPagesRouteImport.update({
+  id: '/pages',
+  path: '/pages',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminPastorsRoute = AdminPastorsRouteImport.update({
+  id: '/pastors',
+  path: '/pastors',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminPodcastsRoute = AdminPodcastsRouteImport.update({
+  id: '/podcasts',
+  path: '/podcasts',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminPrayerRoute = AdminPrayerRouteImport.update({
+  id: '/prayer',
+  path: '/prayer',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminRegistrationsRoute = AdminRegistrationsRouteImport.update({
+  id: '/registrations',
+  path: '/registrations',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminSermonsRoute = AdminSermonsRouteImport.update({
+  id: '/sermons',
+  path: '/sermons',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminSettingsRoute = AdminSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminTestimoniesRoute = AdminTestimoniesRouteImport.update({
+  id: '/testimonies',
+  path: '/testimonies',
+  getParentRoute: () => AdminRoute,
+} as any)
+const AdminVisitsRoute = AdminVisitsRouteImport.update({
+  id: '/visits',
+  path: '/visits',
+  getParentRoute: () => AdminRoute,
+} as any)
+const EventsIndexRoute = EventsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => EventsRoute,
+} as any)
+const EventsAlbumsRoute = EventsAlbumsRouteImport.update({
+  id: '/albums',
+  path: '/albums',
+  getParentRoute: () => EventsRoute,
+} as any)
+const EventsCouplesRoute = EventsCouplesRouteImport.update({
+  id: '/couples',
+  path: '/couples',
+  getParentRoute: () => EventsRoute,
+} as any)
+const EventsCouplesRetreatRoute = EventsCouplesRetreatRouteImport.update({
+  id: '/couples-retreat',
+  path: '/couples-retreat',
+  getParentRoute: () => EventsRoute,
+} as any)
+const MediaIndexRoute = MediaIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => MediaRoute,
+} as any)
+const MediaGalleryRoute = MediaGalleryRouteImport.update({
+  id: '/gallery',
+  path: '/gallery',
+  getParentRoute: () => MediaRoute,
+} as any)
+const MediaPodcastRoute = MediaPodcastRouteImport.update({
+  id: '/podcast',
+  path: '/podcast',
+  getParentRoute: () => MediaRoute,
+} as any)
+const MinistriesIndexRoute = MinistriesIndexRouteImport.update({
+  id: '/ministries/',
+  path: '/ministries/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MinistriesSlugRoute = MinistriesSlugRouteImport.update({
+  id: '/ministries/$slug',
+  path: '/ministries/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const MinistriesCommunityOutreachRoute =
+  MinistriesCommunityOutreachRouteImport.update({
+    id: '/ministries/community-outreach',
+    path: '/ministries/community-outreach',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MinistriesMensFellowshipRoute =
+  MinistriesMensFellowshipRouteImport.update({
+    id: '/ministries/mens-fellowship',
+    path: '/ministries/mens-fellowship',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const MinistriesOutreachRoute = MinistriesOutreachRouteImport.update({
+  id: '/ministries/outreach',
+  path: '/ministries/outreach',
   getParentRoute: () => rootRouteImport,
 } as any)
 const MinistriesWomensFellowshipRoute =
@@ -195,142 +319,30 @@ const MinistriesWomensFellowshipRoute =
     path: '/ministries/womens-fellowship',
     getParentRoute: () => rootRouteImport,
   } as any)
-const MinistriesOutreachRoute = MinistriesOutreachRouteImport.update({
-  id: '/ministries/outreach',
-  path: '/ministries/outreach',
+const PagesGivingRoute = PagesGivingRouteImport.update({
+  id: '/pages/giving',
+  path: '/pages/giving',
   getParentRoute: () => rootRouteImport,
 } as any)
-const MinistriesMensFellowshipRoute =
-  MinistriesMensFellowshipRouteImport.update({
-    id: '/ministries/mens-fellowship',
-    path: '/ministries/mens-fellowship',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MinistriesCommunityOutreachRoute =
-  MinistriesCommunityOutreachRouteImport.update({
-    id: '/ministries/community-outreach',
-    path: '/ministries/community-outreach',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const MinistriesSlugRoute = MinistriesSlugRouteImport.update({
-  id: '/ministries/$slug',
-  path: '/ministries/$slug',
-  getParentRoute: () => rootRouteImport,
+const PodcastsIndexRoute = PodcastsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => PodcastsRoute,
 } as any)
-const MediaPodcastRoute = MediaPodcastRouteImport.update({
-  id: '/podcast',
-  path: '/podcast',
-  getParentRoute: () => MediaRoute,
+const PodcastsSlugRoute = PodcastsSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => PodcastsRoute,
 } as any)
-const MediaGalleryRoute = MediaGalleryRouteImport.update({
-  id: '/gallery',
-  path: '/gallery',
-  getParentRoute: () => MediaRoute,
+const SermonsIndexRoute = SermonsIndexRouteImport.update({
+  id: '/',
+  path: '/',
+  getParentRoute: () => SermonsRoute,
 } as any)
-const EventsCouplesRetreatRoute = EventsCouplesRetreatRouteImport.update({
-  id: '/couples-retreat',
-  path: '/couples-retreat',
-  getParentRoute: () => EventsRoute,
-} as any)
-const EventsCouplesRoute = EventsCouplesRouteImport.update({
-  id: '/couples',
-  path: '/couples',
-  getParentRoute: () => EventsRoute,
-} as any)
-const EventsAlbumsRoute = EventsAlbumsRouteImport.update({
-  id: '/albums',
-  path: '/albums',
-  getParentRoute: () => EventsRoute,
-} as any)
-const AdminVisitsRoute = AdminVisitsRouteImport.update({
-  id: '/visits',
-  path: '/visits',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminTestimoniesRoute = AdminTestimoniesRouteImport.update({
-  id: '/testimonies',
-  path: '/testimonies',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminSettingsRoute = AdminSettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminSermonsRoute = AdminSermonsRouteImport.update({
-  id: '/sermons',
-  path: '/sermons',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminRegistrationsRoute = AdminRegistrationsRouteImport.update({
-  id: '/registrations',
-  path: '/registrations',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminPrayerRoute = AdminPrayerRouteImport.update({
-  id: '/prayer',
-  path: '/prayer',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminPodcastsRoute = AdminPodcastsRouteImport.update({
-  id: '/podcasts',
-  path: '/podcasts',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminPastorsRoute = AdminPastorsRouteImport.update({
-  id: '/pastors',
-  path: '/pastors',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminPagesRoute = AdminPagesRouteImport.update({
-  id: '/pages',
-  path: '/pages',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminNavigationRoute = AdminNavigationRouteImport.update({
-  id: '/navigation',
-  path: '/navigation',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminMinistriesRoute = AdminMinistriesRouteImport.update({
-  id: '/ministries',
-  path: '/ministries',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminMediaRoute = AdminMediaRouteImport.update({
-  id: '/media',
-  path: '/media',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminLoginRoute = AdminLoginRouteImport.update({
-  id: '/login',
-  path: '/login',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminGivingRoute = AdminGivingRouteImport.update({
-  id: '/giving',
-  path: '/giving',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminGalleryRoute = AdminGalleryRouteImport.update({
-  id: '/gallery',
-  path: '/gallery',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminEventsRoute = AdminEventsRouteImport.update({
-  id: '/events',
-  path: '/events',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminContactRoute = AdminContactRouteImport.update({
-  id: '/contact',
-  path: '/contact',
-  getParentRoute: () => AdminRoute,
-} as any)
-const AdminAppointmentsRoute = AdminAppointmentsRouteImport.update({
-  id: '/appointments',
-  path: '/appointments',
-  getParentRoute: () => AdminRoute,
+const SermonsSlugRoute = SermonsSlugRouteImport.update({
+  id: '/$slug',
+  path: '/$slug',
+  getParentRoute: () => SermonsRoute,
 } as any)
 const GalleryNggallerySundayServicesRoute =
   GalleryNggallerySundayServicesRouteImport.update({
@@ -349,6 +361,7 @@ export interface FileRoutesByFullPath {
   '/give': typeof GiveRoute
   '/home': typeof HomeRoute
   '/media': typeof MediaRouteWithChildren
+  '/member-businesses': typeof MemberBusinessesRoute
   '/plan-a-visit': typeof PlanAVisitRoute
   '/podcasts': typeof PodcastsRouteWithChildren
   '/prayer-request': typeof PrayerRequestRoute
@@ -363,6 +376,7 @@ export interface FileRoutesByFullPath {
   '/admin/giving': typeof AdminGivingRoute
   '/admin/login': typeof AdminLoginRoute
   '/admin/media': typeof AdminMediaRoute
+  '/admin/member-businesses': typeof AdminMemberBusinessesRoute
   '/admin/ministries': typeof AdminMinistriesRoute
   '/admin/navigation': typeof AdminNavigationRoute
   '/admin/pages': typeof AdminPagesRoute
@@ -402,6 +416,7 @@ export interface FileRoutesByTo {
   '/contact': typeof ContactRoute
   '/give': typeof GiveRoute
   '/home': typeof HomeRoute
+  '/member-businesses': typeof MemberBusinessesRoute
   '/plan-a-visit': typeof PlanAVisitRoute
   '/prayer-request': typeof PrayerRequestRoute
   '/share-testimony': typeof ShareTestimonyRoute
@@ -414,6 +429,7 @@ export interface FileRoutesByTo {
   '/admin/giving': typeof AdminGivingRoute
   '/admin/login': typeof AdminLoginRoute
   '/admin/media': typeof AdminMediaRoute
+  '/admin/member-businesses': typeof AdminMemberBusinessesRoute
   '/admin/ministries': typeof AdminMinistriesRoute
   '/admin/navigation': typeof AdminNavigationRoute
   '/admin/pages': typeof AdminPagesRoute
@@ -457,6 +473,7 @@ export interface FileRoutesById {
   '/give': typeof GiveRoute
   '/home': typeof HomeRoute
   '/media': typeof MediaRouteWithChildren
+  '/member-businesses': typeof MemberBusinessesRoute
   '/plan-a-visit': typeof PlanAVisitRoute
   '/podcasts': typeof PodcastsRouteWithChildren
   '/prayer-request': typeof PrayerRequestRoute
@@ -471,6 +488,7 @@ export interface FileRoutesById {
   '/admin/giving': typeof AdminGivingRoute
   '/admin/login': typeof AdminLoginRoute
   '/admin/media': typeof AdminMediaRoute
+  '/admin/member-businesses': typeof AdminMemberBusinessesRoute
   '/admin/ministries': typeof AdminMinistriesRoute
   '/admin/navigation': typeof AdminNavigationRoute
   '/admin/pages': typeof AdminPagesRoute
@@ -515,6 +533,7 @@ export interface FileRouteTypes {
     | '/give'
     | '/home'
     | '/media'
+    | '/member-businesses'
     | '/plan-a-visit'
     | '/podcasts'
     | '/prayer-request'
@@ -529,6 +548,7 @@ export interface FileRouteTypes {
     | '/admin/giving'
     | '/admin/login'
     | '/admin/media'
+    | '/admin/member-businesses'
     | '/admin/ministries'
     | '/admin/navigation'
     | '/admin/pages'
@@ -568,6 +588,7 @@ export interface FileRouteTypes {
     | '/contact'
     | '/give'
     | '/home'
+    | '/member-businesses'
     | '/plan-a-visit'
     | '/prayer-request'
     | '/share-testimony'
@@ -580,6 +601,7 @@ export interface FileRouteTypes {
     | '/admin/giving'
     | '/admin/login'
     | '/admin/media'
+    | '/admin/member-businesses'
     | '/admin/ministries'
     | '/admin/navigation'
     | '/admin/pages'
@@ -622,6 +644,7 @@ export interface FileRouteTypes {
     | '/give'
     | '/home'
     | '/media'
+    | '/member-businesses'
     | '/plan-a-visit'
     | '/podcasts'
     | '/prayer-request'
@@ -636,6 +659,7 @@ export interface FileRouteTypes {
     | '/admin/giving'
     | '/admin/login'
     | '/admin/media'
+    | '/admin/member-businesses'
     | '/admin/ministries'
     | '/admin/navigation'
     | '/admin/pages'
@@ -679,6 +703,7 @@ export interface RootRouteChildren {
   GiveRoute: typeof GiveRoute
   HomeRoute: typeof HomeRoute
   MediaRoute: typeof MediaRouteWithChildren
+  MemberBusinessesRoute: typeof MemberBusinessesRoute
   PlanAVisitRoute: typeof PlanAVisitRoute
   PodcastsRoute: typeof PodcastsRouteWithChildren
   PrayerRequestRoute: typeof PrayerRequestRoute
@@ -698,102 +723,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/testimonies': {
-      id: '/testimonies'
-      path: '/testimonies'
-      fullPath: '/testimonies'
-      preLoaderRoute: typeof TestimoniesRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sitemap.xml': {
-      id: '/sitemap.xml'
-      path: '/sitemap.xml'
-      fullPath: '/sitemap.xml'
-      preLoaderRoute: typeof SitemapDotxmlRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/share-testimony': {
-      id: '/share-testimony'
-      path: '/share-testimony'
-      fullPath: '/share-testimony'
-      preLoaderRoute: typeof ShareTestimonyRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/sermons': {
-      id: '/sermons'
-      path: '/sermons'
-      fullPath: '/sermons'
-      preLoaderRoute: typeof SermonsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/prayer-request': {
-      id: '/prayer-request'
-      path: '/prayer-request'
-      fullPath: '/prayer-request'
-      preLoaderRoute: typeof PrayerRequestRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/podcasts': {
-      id: '/podcasts'
-      path: '/podcasts'
-      fullPath: '/podcasts'
-      preLoaderRoute: typeof PodcastsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/plan-a-visit': {
-      id: '/plan-a-visit'
-      path: '/plan-a-visit'
-      fullPath: '/plan-a-visit'
-      preLoaderRoute: typeof PlanAVisitRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/media': {
-      id: '/media'
-      path: '/media'
-      fullPath: '/media'
-      preLoaderRoute: typeof MediaRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/home': {
-      id: '/home'
-      path: '/home'
-      fullPath: '/home'
-      preLoaderRoute: typeof HomeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/give': {
-      id: '/give'
-      path: '/give'
-      fullPath: '/give'
-      preLoaderRoute: typeof GiveRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/events': {
-      id: '/events'
-      path: '/events'
-      fullPath: '/events'
-      preLoaderRoute: typeof EventsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/contact': {
-      id: '/contact'
-      path: '/contact'
-      fullPath: '/contact'
-      preLoaderRoute: typeof ContactRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/book-appointment': {
-      id: '/book-appointment'
-      path: '/book-appointment'
-      fullPath: '/book-appointment'
-      preLoaderRoute: typeof BookAppointmentRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/admin': {
-      id: '/admin'
-      path: '/admin'
-      fullPath: '/admin'
-      preLoaderRoute: typeof AdminRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/about': {
@@ -803,47 +737,110 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AboutRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/sermons/': {
-      id: '/sermons/'
-      path: '/'
-      fullPath: '/sermons/'
-      preLoaderRoute: typeof SermonsIndexRouteImport
-      parentRoute: typeof SermonsRoute
-    }
-    '/podcasts/': {
-      id: '/podcasts/'
-      path: '/'
-      fullPath: '/podcasts/'
-      preLoaderRoute: typeof PodcastsIndexRouteImport
-      parentRoute: typeof PodcastsRoute
-    }
-    '/ministries/': {
-      id: '/ministries/'
-      path: '/ministries'
-      fullPath: '/ministries/'
-      preLoaderRoute: typeof MinistriesIndexRouteImport
+    '/book-appointment': {
+      id: '/book-appointment'
+      path: '/book-appointment'
+      fullPath: '/book-appointment'
+      preLoaderRoute: typeof BookAppointmentRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/media/': {
-      id: '/media/'
-      path: '/'
-      fullPath: '/media/'
-      preLoaderRoute: typeof MediaIndexRouteImport
-      parentRoute: typeof MediaRoute
+    '/contact': {
+      id: '/contact'
+      path: '/contact'
+      fullPath: '/contact'
+      preLoaderRoute: typeof ContactRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/events/': {
-      id: '/events/'
-      path: '/'
-      fullPath: '/events/'
-      preLoaderRoute: typeof EventsIndexRouteImport
-      parentRoute: typeof EventsRoute
+    '/events': {
+      id: '/events'
+      path: '/events'
+      fullPath: '/events'
+      preLoaderRoute: typeof EventsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/give': {
+      id: '/give'
+      path: '/give'
+      fullPath: '/give'
+      preLoaderRoute: typeof GiveRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/home': {
+      id: '/home'
+      path: '/home'
+      fullPath: '/home'
+      preLoaderRoute: typeof HomeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/media': {
+      id: '/media'
+      path: '/media'
+      fullPath: '/media'
+      preLoaderRoute: typeof MediaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/member-businesses': {
+      id: '/member-businesses'
+      path: '/member-businesses'
+      fullPath: '/member-businesses'
+      preLoaderRoute: typeof MemberBusinessesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/plan-a-visit': {
+      id: '/plan-a-visit'
+      path: '/plan-a-visit'
+      fullPath: '/plan-a-visit'
+      preLoaderRoute: typeof PlanAVisitRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/podcasts': {
+      id: '/podcasts'
+      path: '/podcasts'
+      fullPath: '/podcasts'
+      preLoaderRoute: typeof PodcastsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/prayer-request': {
+      id: '/prayer-request'
+      path: '/prayer-request'
+      fullPath: '/prayer-request'
+      preLoaderRoute: typeof PrayerRequestRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sermons': {
+      id: '/sermons'
+      path: '/sermons'
+      fullPath: '/sermons'
+      preLoaderRoute: typeof SermonsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/share-testimony': {
+      id: '/share-testimony'
+      path: '/share-testimony'
+      fullPath: '/share-testimony'
+      preLoaderRoute: typeof ShareTestimonyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/sitemap.xml': {
+      id: '/sitemap.xml'
+      path: '/sitemap.xml'
+      fullPath: '/sitemap.xml'
+      preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/testimonies': {
+      id: '/testimonies'
+      path: '/testimonies'
+      fullPath: '/testimonies'
+      preLoaderRoute: typeof TestimoniesRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/admin/': {
       id: '/admin/'
@@ -852,207 +849,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminIndexRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/sermons/$slug': {
-      id: '/sermons/$slug'
-      path: '/$slug'
-      fullPath: '/sermons/$slug'
-      preLoaderRoute: typeof SermonsSlugRouteImport
-      parentRoute: typeof SermonsRoute
-    }
-    '/podcasts/$slug': {
-      id: '/podcasts/$slug'
-      path: '/$slug'
-      fullPath: '/podcasts/$slug'
-      preLoaderRoute: typeof PodcastsSlugRouteImport
-      parentRoute: typeof PodcastsRoute
-    }
-    '/pages/giving': {
-      id: '/pages/giving'
-      path: '/pages/giving'
-      fullPath: '/pages/giving'
-      preLoaderRoute: typeof PagesGivingRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ministries/womens-fellowship': {
-      id: '/ministries/womens-fellowship'
-      path: '/ministries/womens-fellowship'
-      fullPath: '/ministries/womens-fellowship'
-      preLoaderRoute: typeof MinistriesWomensFellowshipRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ministries/outreach': {
-      id: '/ministries/outreach'
-      path: '/ministries/outreach'
-      fullPath: '/ministries/outreach'
-      preLoaderRoute: typeof MinistriesOutreachRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ministries/mens-fellowship': {
-      id: '/ministries/mens-fellowship'
-      path: '/ministries/mens-fellowship'
-      fullPath: '/ministries/mens-fellowship'
-      preLoaderRoute: typeof MinistriesMensFellowshipRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ministries/community-outreach': {
-      id: '/ministries/community-outreach'
-      path: '/ministries/community-outreach'
-      fullPath: '/ministries/community-outreach'
-      preLoaderRoute: typeof MinistriesCommunityOutreachRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/ministries/$slug': {
-      id: '/ministries/$slug'
-      path: '/ministries/$slug'
-      fullPath: '/ministries/$slug'
-      preLoaderRoute: typeof MinistriesSlugRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/media/podcast': {
-      id: '/media/podcast'
-      path: '/podcast'
-      fullPath: '/media/podcast'
-      preLoaderRoute: typeof MediaPodcastRouteImport
-      parentRoute: typeof MediaRoute
-    }
-    '/media/gallery': {
-      id: '/media/gallery'
-      path: '/gallery'
-      fullPath: '/media/gallery'
-      preLoaderRoute: typeof MediaGalleryRouteImport
-      parentRoute: typeof MediaRoute
-    }
-    '/events/couples-retreat': {
-      id: '/events/couples-retreat'
-      path: '/couples-retreat'
-      fullPath: '/events/couples-retreat'
-      preLoaderRoute: typeof EventsCouplesRetreatRouteImport
-      parentRoute: typeof EventsRoute
-    }
-    '/events/couples': {
-      id: '/events/couples'
-      path: '/couples'
-      fullPath: '/events/couples'
-      preLoaderRoute: typeof EventsCouplesRouteImport
-      parentRoute: typeof EventsRoute
-    }
-    '/events/albums': {
-      id: '/events/albums'
-      path: '/albums'
-      fullPath: '/events/albums'
-      preLoaderRoute: typeof EventsAlbumsRouteImport
-      parentRoute: typeof EventsRoute
-    }
-    '/admin/visits': {
-      id: '/admin/visits'
-      path: '/visits'
-      fullPath: '/admin/visits'
-      preLoaderRoute: typeof AdminVisitsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/testimonies': {
-      id: '/admin/testimonies'
-      path: '/testimonies'
-      fullPath: '/admin/testimonies'
-      preLoaderRoute: typeof AdminTestimoniesRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/settings': {
-      id: '/admin/settings'
-      path: '/settings'
-      fullPath: '/admin/settings'
-      preLoaderRoute: typeof AdminSettingsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/sermons': {
-      id: '/admin/sermons'
-      path: '/sermons'
-      fullPath: '/admin/sermons'
-      preLoaderRoute: typeof AdminSermonsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/registrations': {
-      id: '/admin/registrations'
-      path: '/registrations'
-      fullPath: '/admin/registrations'
-      preLoaderRoute: typeof AdminRegistrationsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/prayer': {
-      id: '/admin/prayer'
-      path: '/prayer'
-      fullPath: '/admin/prayer'
-      preLoaderRoute: typeof AdminPrayerRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/podcasts': {
-      id: '/admin/podcasts'
-      path: '/podcasts'
-      fullPath: '/admin/podcasts'
-      preLoaderRoute: typeof AdminPodcastsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/pastors': {
-      id: '/admin/pastors'
-      path: '/pastors'
-      fullPath: '/admin/pastors'
-      preLoaderRoute: typeof AdminPastorsRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/pages': {
-      id: '/admin/pages'
-      path: '/pages'
-      fullPath: '/admin/pages'
-      preLoaderRoute: typeof AdminPagesRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/navigation': {
-      id: '/admin/navigation'
-      path: '/navigation'
-      fullPath: '/admin/navigation'
-      preLoaderRoute: typeof AdminNavigationRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/ministries': {
-      id: '/admin/ministries'
-      path: '/ministries'
-      fullPath: '/admin/ministries'
-      preLoaderRoute: typeof AdminMinistriesRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/media': {
-      id: '/admin/media'
-      path: '/media'
-      fullPath: '/admin/media'
-      preLoaderRoute: typeof AdminMediaRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/login': {
-      id: '/admin/login'
-      path: '/login'
-      fullPath: '/admin/login'
-      preLoaderRoute: typeof AdminLoginRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/giving': {
-      id: '/admin/giving'
-      path: '/giving'
-      fullPath: '/admin/giving'
-      preLoaderRoute: typeof AdminGivingRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/gallery': {
-      id: '/admin/gallery'
-      path: '/gallery'
-      fullPath: '/admin/gallery'
-      preLoaderRoute: typeof AdminGalleryRouteImport
-      parentRoute: typeof AdminRoute
-    }
-    '/admin/events': {
-      id: '/admin/events'
-      path: '/events'
-      fullPath: '/admin/events'
-      preLoaderRoute: typeof AdminEventsRouteImport
+    '/admin/appointments': {
+      id: '/admin/appointments'
+      path: '/appointments'
+      fullPath: '/admin/appointments'
+      preLoaderRoute: typeof AdminAppointmentsRouteImport
       parentRoute: typeof AdminRoute
     }
     '/admin/contact': {
@@ -1062,12 +863,250 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AdminContactRouteImport
       parentRoute: typeof AdminRoute
     }
-    '/admin/appointments': {
-      id: '/admin/appointments'
-      path: '/appointments'
-      fullPath: '/admin/appointments'
-      preLoaderRoute: typeof AdminAppointmentsRouteImport
+    '/admin/events': {
+      id: '/admin/events'
+      path: '/events'
+      fullPath: '/admin/events'
+      preLoaderRoute: typeof AdminEventsRouteImport
       parentRoute: typeof AdminRoute
+    }
+    '/admin/gallery': {
+      id: '/admin/gallery'
+      path: '/gallery'
+      fullPath: '/admin/gallery'
+      preLoaderRoute: typeof AdminGalleryRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/giving': {
+      id: '/admin/giving'
+      path: '/giving'
+      fullPath: '/admin/giving'
+      preLoaderRoute: typeof AdminGivingRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/login': {
+      id: '/admin/login'
+      path: '/login'
+      fullPath: '/admin/login'
+      preLoaderRoute: typeof AdminLoginRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/media': {
+      id: '/admin/media'
+      path: '/media'
+      fullPath: '/admin/media'
+      preLoaderRoute: typeof AdminMediaRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/member-businesses': {
+      id: '/admin/member-businesses'
+      path: '/member-businesses'
+      fullPath: '/admin/member-businesses'
+      preLoaderRoute: typeof AdminMemberBusinessesRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/ministries': {
+      id: '/admin/ministries'
+      path: '/ministries'
+      fullPath: '/admin/ministries'
+      preLoaderRoute: typeof AdminMinistriesRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/navigation': {
+      id: '/admin/navigation'
+      path: '/navigation'
+      fullPath: '/admin/navigation'
+      preLoaderRoute: typeof AdminNavigationRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/pages': {
+      id: '/admin/pages'
+      path: '/pages'
+      fullPath: '/admin/pages'
+      preLoaderRoute: typeof AdminPagesRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/pastors': {
+      id: '/admin/pastors'
+      path: '/pastors'
+      fullPath: '/admin/pastors'
+      preLoaderRoute: typeof AdminPastorsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/podcasts': {
+      id: '/admin/podcasts'
+      path: '/podcasts'
+      fullPath: '/admin/podcasts'
+      preLoaderRoute: typeof AdminPodcastsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/prayer': {
+      id: '/admin/prayer'
+      path: '/prayer'
+      fullPath: '/admin/prayer'
+      preLoaderRoute: typeof AdminPrayerRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/registrations': {
+      id: '/admin/registrations'
+      path: '/registrations'
+      fullPath: '/admin/registrations'
+      preLoaderRoute: typeof AdminRegistrationsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/sermons': {
+      id: '/admin/sermons'
+      path: '/sermons'
+      fullPath: '/admin/sermons'
+      preLoaderRoute: typeof AdminSermonsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/settings': {
+      id: '/admin/settings'
+      path: '/settings'
+      fullPath: '/admin/settings'
+      preLoaderRoute: typeof AdminSettingsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/testimonies': {
+      id: '/admin/testimonies'
+      path: '/testimonies'
+      fullPath: '/admin/testimonies'
+      preLoaderRoute: typeof AdminTestimoniesRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/admin/visits': {
+      id: '/admin/visits'
+      path: '/visits'
+      fullPath: '/admin/visits'
+      preLoaderRoute: typeof AdminVisitsRouteImport
+      parentRoute: typeof AdminRoute
+    }
+    '/events/': {
+      id: '/events/'
+      path: '/'
+      fullPath: '/events/'
+      preLoaderRoute: typeof EventsIndexRouteImport
+      parentRoute: typeof EventsRoute
+    }
+    '/events/albums': {
+      id: '/events/albums'
+      path: '/albums'
+      fullPath: '/events/albums'
+      preLoaderRoute: typeof EventsAlbumsRouteImport
+      parentRoute: typeof EventsRoute
+    }
+    '/events/couples': {
+      id: '/events/couples'
+      path: '/couples'
+      fullPath: '/events/couples'
+      preLoaderRoute: typeof EventsCouplesRouteImport
+      parentRoute: typeof EventsRoute
+    }
+    '/events/couples-retreat': {
+      id: '/events/couples-retreat'
+      path: '/couples-retreat'
+      fullPath: '/events/couples-retreat'
+      preLoaderRoute: typeof EventsCouplesRetreatRouteImport
+      parentRoute: typeof EventsRoute
+    }
+    '/media/': {
+      id: '/media/'
+      path: '/'
+      fullPath: '/media/'
+      preLoaderRoute: typeof MediaIndexRouteImport
+      parentRoute: typeof MediaRoute
+    }
+    '/media/gallery': {
+      id: '/media/gallery'
+      path: '/gallery'
+      fullPath: '/media/gallery'
+      preLoaderRoute: typeof MediaGalleryRouteImport
+      parentRoute: typeof MediaRoute
+    }
+    '/media/podcast': {
+      id: '/media/podcast'
+      path: '/podcast'
+      fullPath: '/media/podcast'
+      preLoaderRoute: typeof MediaPodcastRouteImport
+      parentRoute: typeof MediaRoute
+    }
+    '/ministries/': {
+      id: '/ministries/'
+      path: '/ministries'
+      fullPath: '/ministries/'
+      preLoaderRoute: typeof MinistriesIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ministries/$slug': {
+      id: '/ministries/$slug'
+      path: '/ministries/$slug'
+      fullPath: '/ministries/$slug'
+      preLoaderRoute: typeof MinistriesSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ministries/community-outreach': {
+      id: '/ministries/community-outreach'
+      path: '/ministries/community-outreach'
+      fullPath: '/ministries/community-outreach'
+      preLoaderRoute: typeof MinistriesCommunityOutreachRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ministries/mens-fellowship': {
+      id: '/ministries/mens-fellowship'
+      path: '/ministries/mens-fellowship'
+      fullPath: '/ministries/mens-fellowship'
+      preLoaderRoute: typeof MinistriesMensFellowshipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ministries/outreach': {
+      id: '/ministries/outreach'
+      path: '/ministries/outreach'
+      fullPath: '/ministries/outreach'
+      preLoaderRoute: typeof MinistriesOutreachRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/ministries/womens-fellowship': {
+      id: '/ministries/womens-fellowship'
+      path: '/ministries/womens-fellowship'
+      fullPath: '/ministries/womens-fellowship'
+      preLoaderRoute: typeof MinistriesWomensFellowshipRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/pages/giving': {
+      id: '/pages/giving'
+      path: '/pages/giving'
+      fullPath: '/pages/giving'
+      preLoaderRoute: typeof PagesGivingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/podcasts/': {
+      id: '/podcasts/'
+      path: '/'
+      fullPath: '/podcasts/'
+      preLoaderRoute: typeof PodcastsIndexRouteImport
+      parentRoute: typeof PodcastsRoute
+    }
+    '/podcasts/$slug': {
+      id: '/podcasts/$slug'
+      path: '/$slug'
+      fullPath: '/podcasts/$slug'
+      preLoaderRoute: typeof PodcastsSlugRouteImport
+      parentRoute: typeof PodcastsRoute
+    }
+    '/sermons/': {
+      id: '/sermons/'
+      path: '/'
+      fullPath: '/sermons/'
+      preLoaderRoute: typeof SermonsIndexRouteImport
+      parentRoute: typeof SermonsRoute
+    }
+    '/sermons/$slug': {
+      id: '/sermons/$slug'
+      path: '/$slug'
+      fullPath: '/sermons/$slug'
+      preLoaderRoute: typeof SermonsSlugRouteImport
+      parentRoute: typeof SermonsRoute
     }
     '/gallery/nggallery/sunday-services': {
       id: '/gallery/nggallery/sunday-services'
@@ -1087,6 +1126,7 @@ interface AdminRouteChildren {
   AdminGivingRoute: typeof AdminGivingRoute
   AdminLoginRoute: typeof AdminLoginRoute
   AdminMediaRoute: typeof AdminMediaRoute
+  AdminMemberBusinessesRoute: typeof AdminMemberBusinessesRoute
   AdminMinistriesRoute: typeof AdminMinistriesRoute
   AdminNavigationRoute: typeof AdminNavigationRoute
   AdminPagesRoute: typeof AdminPagesRoute
@@ -1109,6 +1149,7 @@ const AdminRouteChildren: AdminRouteChildren = {
   AdminGivingRoute: AdminGivingRoute,
   AdminLoginRoute: AdminLoginRoute,
   AdminMediaRoute: AdminMediaRoute,
+  AdminMemberBusinessesRoute: AdminMemberBusinessesRoute,
   AdminMinistriesRoute: AdminMinistriesRoute,
   AdminNavigationRoute: AdminNavigationRoute,
   AdminPagesRoute: AdminPagesRoute,
@@ -1193,6 +1234,7 @@ const rootRouteChildren: RootRouteChildren = {
   GiveRoute: GiveRoute,
   HomeRoute: HomeRoute,
   MediaRoute: MediaRouteWithChildren,
+  MemberBusinessesRoute: MemberBusinessesRoute,
   PlanAVisitRoute: PlanAVisitRoute,
   PodcastsRoute: PodcastsRouteWithChildren,
   PrayerRequestRoute: PrayerRequestRoute,

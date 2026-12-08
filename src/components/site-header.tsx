@@ -70,6 +70,7 @@ const NAV: NavItem[] = [
       { label: "Prayer Request", to: "/prayer-request" },
       { label: "Testimonies", to: "/testimonies" },
       { label: "Share a Testimony", to: "/share-testimony" },
+      { label: "Member Businesses", to: "/member-businesses" },
     ],
   },
 ];
