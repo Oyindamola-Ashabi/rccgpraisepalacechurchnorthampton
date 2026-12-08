@@ -44,6 +44,7 @@ export function SiteFooter() {
             <li><Link to="/prayer-request" className="hover:text-[#F0DE51]">Prayer Request</Link></li>
             <li><Link to="/testimonies" className="hover:text-[#F0DE51]">Testimonies</Link></li>
             <li><Link to="/share-testimony" className="hover:text-[#F0DE51]">Share a Testimony</Link></li>
+            <li><Link to="/member-businesses" className="hover:text-[#F0DE51]">Member Businesses</Link></li>
           </ul>
         </div>
 
